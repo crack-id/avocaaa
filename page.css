@@ -1,0 +1,71 @@
+    /* Card */
+      .card-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 24px;
+            color: #1b4332;
+        }
+
+        .card-text {
+            font-family: 'Lato', sans-serif;
+            font-size: 15px;
+            font-weight: 300;
+            line-height: 1.9;
+            letter-spacing: 0.3px;
+            color: #666;
+        }
+    
+
+    /* CSS HOVER CARD */
+    
+.hover-card {
+    position: relative;
+    display: block;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: black;
+}
+
+.hover-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+
+.hover-card .card-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    background: rgba(0, 0, 0, 0.45);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.hover-card:hover .card-overlay {
+    opacity: 1;
+}
+
+.hover-card:hover img {
+    transform: scale(1.05);
+}
+
+/* SERVICES TITLE */
+.services-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600;
+    line-height: 1.2;
+    color: #1b4332;
+    text-align: center;
+    margin: 0 0 2.5rem;
+}
+
+.services-title span {
+    color: #588157;
+    font-style: italic;
+}
